@@ -10,6 +10,7 @@ cmake -DCMAKE_BUILD_TYPE=Debug -DLLVM_ENABLE_PROJECTS="clang;lld;lldb" -DLLVM_TA
 compile llvm - ram 50G+ needs. target risc-v add.
 
 sysroot
+https://github.com/riscv-collab/riscv-gnu-toolchain
 
 # qemu, spike
 test qemu or spike with binary.
