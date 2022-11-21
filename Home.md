@@ -12,6 +12,8 @@ compile llvm - ram 50G+ needs. target risc-v add.
 sysroot
 https://github.com/riscv-collab/riscv-gnu-toolchain
 
+release - riscv32-glibc-xxx.tar.gz
+
 # qemu, spike
 test qemu or spike with binary.
 
