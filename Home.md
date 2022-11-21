@@ -14,6 +14,8 @@ https://github.com/riscv-collab/riscv-gnu-toolchain
 
 release - riscv32-glibc-xxx.tar.gz
 
+https://code.videolan.org/videolan/dav1d
+
 # qemu, spike
 test qemu or spike with binary.
 
