@@ -1,5 +1,15 @@
 Welcome to the aqua wiki!
 
+# uboot, kernel
+uboot with qemu_spl
+kernel with default.
+
+# rootfs
+arch https://archriscv.felixc.at/
+
+# qemu
+
+
 # LLVM
 At least LLVM 16.0 - for vector supported https://llvm.org/docs//RISCVUsage.html.
 
@@ -15,8 +25,3 @@ https://github.com/riscv-collab/riscv-gnu-toolchain
 release - riscv32-glibc-xxx.tar.gz
 
 https://code.videolan.org/videolan/dav1d
-
-# qemu, spike
-test qemu or spike with binary.
-
-# real software
