@@ -8,8 +8,10 @@ kernel with default.
 arch https://archriscv.felixc.at/
 
 # qemu
-
-
+```
+../configure --target-list=riscv32-softmmu,riscv64-softmmu --enable-vhost-net --enable-vhost-user
+ninja
+```
 # LLVM
 At least LLVM 16.0 - for vector supported https://llvm.org/docs//RISCVUsage.html.
 
