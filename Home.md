@@ -1,6 +1,6 @@
 Welcome to the aqua wiki!
 # toolchain
-https://github.com/stnolting/riscv-gcc-prebuilt#Available-Toolchains
+https://toolchains.bootlin.com/
 
 # uboot, kernel
 uboot with 
