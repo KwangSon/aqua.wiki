@@ -1,10 +1,12 @@
 Welcome to the aqua wiki!
+# toolchain
+https://github.com/stnolting/riscv-gcc-prebuilt#Available-Toolchains
 
 # uboot, kernel
 uboot with 
 ```
 make qemu-riscv64_spl_defconfig
-CROSS_COM make
+CROSS_COMPILE=riscv64-unknown-elf- make
 ```
 kernel with default.
 ```
