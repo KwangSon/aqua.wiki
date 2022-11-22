@@ -1,8 +1,16 @@
 Welcome to the aqua wiki!
 
 # uboot, kernel
-uboot with qemu_spl
+uboot with 
+```
+make qemu-riscv64_spl_defconfig
+CROSS_COM make
+```
 kernel with default.
+```
+ARCH= make defconfig
+ARCH= CROS_CM make
+```
 
 # rootfs
 arch https://archriscv.felixc.at/
