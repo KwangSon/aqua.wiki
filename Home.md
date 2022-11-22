@@ -10,8 +10,9 @@ CROSS_COMPILE=riscv64-unknown-elf- make
 ```
 kernel with default.
 ```
-ARCH= make defconfig
-ARCH= CROS_CM make
+
+ARCH=riscv CROSS_COMPILE=riscv64-unknown-elf- make defconfig
+ARCH=riscv CROSS_COMPILE=riscv64-unknown-elf- make
 ```
 
 # rootfs
