@@ -6,13 +6,13 @@ https://toolchains.bootlin.com/
 uboot with 
 ```
 make qemu-riscv64_spl_defconfig
-CROSS_COMPILE=riscv64-unknown-elf- make
+CROSS_COMPILE=riscv64-buildroot-linux-gnu- make
 ```
 kernel with default.
 ```
 
-ARCH=riscv CROSS_COMPILE=riscv64-unknown-elf- make defconfig
-ARCH=riscv CROSS_COMPILE=riscv64-unknown-elf- make
+ARCH=riscv CROSS_COMPILE=riscv64-buildroot-linux-gnu- make defconfig
+ARCH=riscv CROSS_COMPILE=riscv64-buildroot-linux-gnu- make
 ```
 
 # rootfs
