@@ -19,6 +19,7 @@ ARCH=riscv CROSS_COMPILE=riscv64-buildroot-linux-gnu- make
 arch https://archriscv.felixc.at/
 
 # qemu
+qemu-user-static
 ```
 ../configure --target-list=riscv32-softmmu,riscv64-softmmu --enable-vhost-net --enable-vhost-user
 ninja
