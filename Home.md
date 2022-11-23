@@ -1,5 +1,8 @@
 Welcome to the aqua wiki!
 
+https://blog.jiejiss.com/Setup-an-Arch-Linux-RISC-V-Development-Environment/
+
+
 # toolchain
 https://toolchains.bootlin.com/
 
