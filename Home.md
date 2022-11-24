@@ -43,3 +43,9 @@ https://github.com/riscv-collab/riscv-gnu-toolchain
 release - riscv32-glibc-xxx.tar.gz
 
 https://code.videolan.org/videolan/dav1d
+
+# profile
+
+https://en.wikipedia.org/wiki/Binfmt_misc
+qemu user static
+https://www.qemu.org/docs/master/devel/tcg-plugins.html
