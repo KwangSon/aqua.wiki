@@ -28,6 +28,10 @@ qemu-user-static
 ../configure --target-list=riscv32-softmmu,riscv64-softmmu --enable-vhost-net --enable-vhost-user
 ninja
 ```
+# gcc
+```
+configure --enable-languages=c,c++ --disable-multilib
+```
 # LLVM
 At least LLVM 16.0 - for vector supported https://llvm.org/docs//RISCVUsage.html.
 
