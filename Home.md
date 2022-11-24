@@ -14,7 +14,6 @@ CROSS_COMPILE=riscv64-buildroot-linux-gnu- make
 ```
 kernel with default.
 ```
-
 ARCH=riscv CROSS_COMPILE=riscv64-buildroot-linux-gnu- make defconfig
 ARCH=riscv CROSS_COMPILE=riscv64-buildroot-linux-gnu- make
 ```
@@ -39,6 +38,10 @@ At least LLVM 16.0 - for vector supported https://llvm.org/docs//RISCVUsage.html
 cmake -G Ninja -DCMAKE_BUILD_TYPE=Debug -DLLVM_ENABLE_PROJECTS="clang;lld;lldb" -DLLVM_TARGETS_TO_BUILD="RISCV" ..
 ```
 
+https://llvm.org/docs/HowToCrossCompileLLVM.html
+```
+
+```
 compile llvm - ram 50G+ needs. target risc-v add.
 
 sysroot
