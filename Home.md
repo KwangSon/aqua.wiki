@@ -1,5 +1,7 @@
 Welcome to the aqua wiki!
 
+gcc not just suuport -> change gcc branch to rvv.
+
 https://blog.jiejiss.com/Setup-an-Arch-Linux-RISC-V-Development-Environment/
 
 
