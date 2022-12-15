@@ -4,6 +4,10 @@ rv32emac_zve32x
 Zicsr_Zifencei?
 G | Shorthand for the IMAFDZicsr_Zifencei base and extensions
 
+ibex32 "small" profile (system verilog) + pulp ara(but it's 64bit!).
+
+both licensed OK.
+
 gcc not just suuport -> change gcc branch to rvv.
 
 https://blog.jiejiss.com/Setup-an-Arch-Linux-RISC-V-Development-Environment/
