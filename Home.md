@@ -58,3 +58,8 @@ https://code.videolan.org/videolan/dav1d
 https://en.wikipedia.org/wiki/Binfmt_misc
 qemu user static
 https://www.qemu.org/docs/master/devel/tcg-plugins.html
+
+# web compiler
+https://godbolt.org
+
+rv64gcv supported.
