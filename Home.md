@@ -1,5 +1,9 @@
 Welcome to the aqua wiki!
 
+rv32emac_zve32x
+Zicsr_Zifencei?
+G | Shorthand for the IMAFDZicsr_Zifencei base and extensions
+
 gcc not just suuport -> change gcc branch to rvv.
 
 https://blog.jiejiss.com/Setup-an-Arch-Linux-RISC-V-Development-Environment/
