@@ -1,6 +1,6 @@
 Welcome to the aqua wiki!
 
-rv32emac_zve32x
+32imc_zve32x
 Zicsr_Zifencei?
 G | Shorthand for the IMAFDZicsr_Zifencei base and extensions
 
