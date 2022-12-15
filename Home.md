@@ -1,7 +1,9 @@
 Welcome to the aqua wiki!
 
-32imc_zve32x
-Zicsr_Zifencei?
+https://godbolt.org
+
+-march=rv32imc_zve32x -> llvm compilable!
+
 G | Shorthand for the IMAFDZicsr_Zifencei base and extensions
 
 ibex32 "small" profile (system verilog) + pulp ara(but it's 64bit!).
@@ -66,8 +68,3 @@ https://code.videolan.org/videolan/dav1d
 https://en.wikipedia.org/wiki/Binfmt_misc
 qemu user static
 https://www.qemu.org/docs/master/devel/tcg-plugins.html
-
-# web compiler
-https://godbolt.org
-
-rv64gcv supported.
