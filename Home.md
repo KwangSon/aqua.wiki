@@ -38,6 +38,9 @@ qemu-user-static
 ```
 ../configure --target-list=riscv32-softmmu,riscv64-softmmu --enable-vhost-net --enable-vhost-user
 ninja
+
+//user mode
+../configure --target-list=riscv32-softmmu  --enable-debug --enable-linux-user --enable-kvm
 ```
 # gcc
 ```
