@@ -40,7 +40,7 @@ qemu-user-static
 ninja
 
 //user mode
-../configure --target-list=riscv32-softmmu  --enable-debug --enable-linux-user --enable-kvm
+../configure --target-list=riscv32-softmmu,riscv32-linux-user --enable-debug --enable-linux-user --enable-kvm
 ```
 # gcc
 ```
