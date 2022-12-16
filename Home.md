@@ -45,6 +45,7 @@ ninja
 # gcc
 ```
 configure --enable-languages=c,c++ --disable-multilib
+../configure --prefix=/opt/riscv --with-arch=rv32imc_zve32x --with-abi=ilp32
 ```
 # LLVM
 At least LLVM 16.0 - for vector supported https://llvm.org/docs//RISCVUsage.html.
